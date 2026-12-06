@@ -1,0 +1,8 @@
+{
+  "name": "VidyaDesk — School Management System",
+  "description": "Complete school management system with role-based access control, academic operations, student profiles, infographics, and campus portals.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
